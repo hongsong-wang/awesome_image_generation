@@ -3,9 +3,12 @@ Representive papers of our groups for image generation and editing. For more wor
 
 # [Dragging with Geometry: From Pixels to Geometry-Guided Image Editing](https://arxiv.org/pdf/2509.25740), ICLR, 2026, [Code](https://github.com/xinyu-pu/GeoDrag), [Demo](https://xinyu-pu.github.io/projects/geodrag/)
 This work incorporates 3D geometric cues into image editing, and is one of the first representative works for drag-based image editing.
+![Dragging with Geometry pipeline](images/drag_iclr26.png)
 
 # [Drag as Evidence: Motion-Grounded Latent Recomposition for Drag-Based Editing](https://arxiv.org/pdf/2609.36755), NeurIPS, 2026, [Code](https://github.com/xinyu-pu/MoRe-Drag), [Demo](https://xinyu-pu.github.io/projects/more-drag/)
 This work couples the strong generative prior of modern editors with explicit motion evidence to obtain natural and motion-consistent edits, and achieves both accurate dragging and natural appearance.
+![Dragging with Geometry pipeline](images/drag_neurips26.png)
 
 # [When Policy Entropy Constraint Fails: Preserving Diversity in Flow-based RLHF via Perceptual Entropy](https://arxiv.org/pdf/2605.12112), NeurIPS, 2026, [Code](https://github.com/Xiaofeng-Tan/PerceptualEntropy), [Demo](https://xiaofeng-tan.github.io/projects/PEC/)
 This work explores the entropy mechanism in flow matching and introduce perceptual entropy to preserve diversity while improving image quality.
+![Perceptual Entropy](images/neurips26.png)
