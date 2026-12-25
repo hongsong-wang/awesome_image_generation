@@ -16,3 +16,5 @@ This work explores the entropy mechanism in flow matching and introduce perceptu
 # [Getting Space Right: Agentic Rewards for Image Generation](https://arxiv.org/pdf/2610.14852), ICLR, 2027, [Demo](https://xiaofeng-tan.github.io/projects/spatialcritic/)
 This work introduces a curriculum-guided reinforcement learning paradigm for spatial text-to-image post-training, comprising an agentic reward model that leverages vision foundation models for robust supervision, and a progressive curriculum from basic spatial capabilities to complex compositions.
 ![Perceptual Entropy](images/ICLR27.png)
+
+**If you find these works useful, please cite them.**
