@@ -1,4 +1,4 @@
-#  [Awesome Image Generation and Editing](https://hongsong-wang.github.io/skeleton_action_awesome/)
+#  [Awesome Image Generation and Editing](https://hongsong-wang.github.io/awesome_image_generation/), [Github](https://github.com/hongsong-wang/awesome_image_generation)
 Representive papers of our groups for image generation and editing. For more works, please refer to [Motion Intelligence Lab](https://hongsong-wang.github.io/Motion-Intelligence-Lab/).
 
 # [Dragging with Geometry: From Pixels to Geometry-Guided Image Editing](https://arxiv.org/pdf/2509.25740), ICLR, 2026, [Code](https://github.com/xinyu-pu/GeoDrag), [Demo](https://xinyu-pu.github.io/projects/geodrag/)
