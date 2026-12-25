@@ -12,3 +12,7 @@ This work couples the strong generative prior of modern editors with explicit mo
 # [When Policy Entropy Constraint Fails: Preserving Diversity in Flow-based RLHF via Perceptual Entropy](https://arxiv.org/pdf/2605.12112), NeurIPS, 2026, [Code](https://github.com/Xiaofeng-Tan/PerceptualEntropy), [Demo](https://xiaofeng-tan.github.io/projects/PEC/)
 This work explores the entropy mechanism in flow matching and introduce perceptual entropy to preserve diversity while improving image quality.
 ![Perceptual Entropy](images/neurips26.png)
+
+# [Getting Space Right: Agentic Rewards for Image Generation](https://arxiv.org/pdf/2610.14852), ICLR, 2027, [Demo](https://xiaofeng-tan.github.io/projects/spatialcritic/)
+This work introduces a curriculum-guided reinforcement learning paradigm for spatial text-to-image post-training, comprising an agentic reward model that leverages vision foundation models for robust supervision, and a progressive curriculum from basic spatial capabilities to complex compositions.
+![Perceptual Entropy](images/ICLR27.png)
