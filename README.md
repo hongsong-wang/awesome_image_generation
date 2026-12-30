@@ -17,4 +17,8 @@ This work explores the entropy mechanism in flow matching and introduce perceptu
 This work introduces a curriculum-guided reinforcement learning paradigm for spatial text-to-image post-training, comprising an agentic reward model that leverages vision foundation models for robust supervision, and a progressive curriculum from basic spatial capabilities to complex compositions.
 ![Perceptual Entropy](images/ICLR27.png)
 
+# [StableCtrl: Residual Optimal Control for One-Step Image Editing](https://arxiv.org/pdf/2612.41722), ICLR, 2027, [Code](https://github.com/ThomasWong26/StableCtrl)
+This work introduces an inversion-free framework for stable one-step image editing. StableCtrl casts one-step editing as a regularized optimal control problem and treats source-target residuals as noisy control cues instead of directly applying them as editing directions.
+
+
 **If you find these works useful, please cite them.**
