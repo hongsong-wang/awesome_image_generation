@@ -19,6 +19,6 @@ This work introduces a curriculum-guided reinforcement learning paradigm for spa
 
 # [StableCtrl: Residual Optimal Control for One-Step Image Editing](https://arxiv.org/pdf/2612.41722), ICLR, 2027, [Code](https://github.com/ThomasWong26/StableCtrl)
 This work introduces an inversion-free framework for stable one-step image editing. StableCtrl casts one-step editing as a regularized optimal control problem and treats source-target residuals as noisy control cues instead of directly applying them as editing directions.
-
+![Residual Optimal Control](images/ScreenShot_2026-12-30_153641_858.png)
 
 **If you find these works useful, please cite them.**
